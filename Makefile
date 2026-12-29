@@ -1,4 +1,4 @@
-VERSION=1.27.1
+VERSION=1.28.0
 
 BUILDCOMMAND=docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7
 
